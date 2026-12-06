@@ -1,0 +1,15 @@
+# Binaries
+*.exe
+*.dll
+*.so
+bin/
+
+# Environment and secrets
+.env
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
